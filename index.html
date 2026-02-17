@@ -1,0 +1,74 @@
+<<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Heist Shops - Prueba</title>
+<style>
+body{font-family:Arial;margin:0;background:#121212;color:white;text-align:center;}
+header{background:#000;color:#fff;padding:20px;font-size:28px;font-weight:bold;}
+.sub{margin:20px;font-size:20px;}
+.tallas button{padding:12px 18px;margin:8px;font-size:16px;border:none;border-radius:8px;background:#e0e0e0;color:black;cursor:pointer;}
+.tallas button:hover{background:#ff0000;color:white;}
+.tenis{display:none;margin-top:20px;}
+.card{background:#1e1e1e;display:inline-block;margin:15px;padding:10px;border-radius:10px;box-shadow:0 0 10px rgba(0,0,0,0.5);}
+.card img{width:220px;height:220px;border-radius:8px;transition: transform 0.3s;}
+.card img:hover{transform: scale(1.05);}
+.card button{margin-top:10px;padding:10px 15px;background:#25D366;color:white;border:none;border-radius:5px;cursor:pointer;}
+.card button:hover{background:#128C7E;}
+.msg{margin:30px;font-size:18px;}
+</style>
+<script>
+function mostrar(id){document.querySelectorAll(".tenis").forEach(x=>{x.style.display="none";});document.getElementById(id).style.display="block";}
+</script>
+</head>
+<body>
+<header>HEIST SHOPS - Prueba</header>
+<div class="sub">Selecciona tu talla</div>
+<div class="tallas">
+<button onclick="mostrar('26')">26 CM / USA 8</button>
+<button onclick="mostrar('27')">27 CM / USA 9</button>
+<button onclick="mostrar('28')">28 CM / USA 10</button>
+</div>
+
+<div id="26" class="tenis">
+<h2>26 CM / USA 8</h2>
+<div class="card">
+<img src="https://via.placeholder.com/220" alt="Modelo HS-001">
+<p>Modelo HS-001</p>
+<button onclick="alert('Aquí iría WhatsApp')">Contactar por WhatsApp</button>
+</div>
+</div>
+
+<div id="27" class="tenis">
+<h2>27 CM / USA 9</h2>
+<div class="card">
+<img src="https://via.placeholder.com/220" alt="Modelo HS-002">
+<p>Modelo HS-002</p>
+<button onclick="alert('Aquí iría WhatsApp')">Contactar por WhatsApp</button>
+</div>
+</div>
+
+<div id="28" class="tenis">
+<h2>28 CM / USA 10</h2>
+<div class="card">
+<img src="https://via.placeholder.com/220" alt="Modelo HS-003">
+<p>Modelo HS-003</p>
+<button onclick="alert('Aquí iría WhatsApp')">Contactar por WhatsApp</button>
+</div>
+</div>
+
+<div class="msg">📱 Selecciona el modelo y mándanos un mensaje por WhatsApp para coordinar precio (simulado).</div>
+</body>
+</html>!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    Hello, World!
+  </h1>
+</body>
+</html>
